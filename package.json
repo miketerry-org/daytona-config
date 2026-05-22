@@ -1,0 +1,23 @@
+{
+  "name": "daytonajs-config",
+  "version": "0.0.2",
+  "description": "Immplments global configuration object",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon index.js",
+    "test": "NODE_ENV=testting jest --watch"
+  },
+  "keywords": [
+    "daytona",
+    "config",
+    "environment",
+    "variables"
+  ],
+  "author": "Mike Terry",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
